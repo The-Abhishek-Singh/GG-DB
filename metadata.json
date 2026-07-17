@@ -1,0 +1,6 @@
+{
+  "name": "Gomu Gomu Profitability OS",
+  "description": "Production-grade enterprise financial and resource allocation system for Gomu Gomu creative and tech departments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
